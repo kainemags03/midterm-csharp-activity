@@ -12,14 +12,7 @@ namespace MyConsoleApp
             // - User must be 18 years or older
             // - User must be a Filipino citizen
 
-            if (age >= 18 && citizen == "yes")
-            {
-                return "You are eligible to vote.";
-            }
-            else
-            {
-                return "You are not eligible to vote.";
-            }
+            return "";
         }
     }
 }
