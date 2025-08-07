@@ -18,10 +18,10 @@ jobs:
         dotnet-version: '8.0.x' # Specify the .NET version
 
     - name: Restore dependencies
-      run: dotnet restore my-console-app.sln
+      run: dotnet restore midterm-csharp-activity.sln
 
     - name: Build
-      run: dotnet build my-console-app.sln --configuration Release --no-restore
+      run: dotnet build midterm-csharp-activity.sln --configuration Release --no-restore
 
     - name: Run tests
       run: dotnet test my-console-app.Tests/my-console-app.Tests.csproj --configuration Release --no-build --verbosity normal
